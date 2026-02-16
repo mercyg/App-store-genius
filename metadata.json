@@ -1,0 +1,5 @@
+{
+  "name": "AppStoreGenius",
+  "description": "AI-powered App Store screenshot generator. Upload your app screenshot, and the AI automatically designs a professional, Apple-compliant marketing asset with catchy copy and color matching.",
+  "requestFramePermissions": []
+}
